@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Celestine | Skincare Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">CELESTINE<span>✦</span></div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+        </nav>
+        <a href="#cart" class="cart-link">Bag (<span id="cart-count">0</span>)</a>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">YOUR DAILY DOSE OF SELF-CARE</p>
+            <h1>Love the skin<br>you're in.</h1>
+            <p>Discover skincare that makes every day feel special.</p>
+            <a href="#shop" class="shop-btn">Explore Collection →</a>
+        </div>
+    </section>
+
+    <section class="shop-section" id="shop">
+        <div class="section-heading">
+            <p class="eyebrow">CURATED FOR YOUR SKIN</p>
+            <h2>Our Bestsellers</h2>
+            <p>Little essentials. Beautiful results.</p>
+        </div>
+
+        <div class="products" id="product-list"></div>
+    </section>
+
+    <section class="about" id="about">
+        <p class="eyebrow">A LITTLE ABOUT US</p>
+        <h2>Beauty begins with care.</h2>
+        <p>At Celestine, we believe skincare is more than a routine.
+        It's a little moment of love you give yourself every day.</p>
+    </section>
+
+    <section class="cart-section" id="cart">
+        <div class="section-heading">
+            <p class="eyebrow">YOUR PICKS</p>
+            <h2>Your Shopping Bag</h2>
+        </div>
+
+        <div id="cart-items"></div>
+        <h3 class="total">Total: ₹<span id="total">0</span></h3>
+
+        <form id="checkout-form">
+            <h3>Checkout Details</h3>
+            <input type="text" id="customer" placeholder="Your Name" required>
+            <input type="tel" id="phone" placeholder="Phone Number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+            <textarea id="address" placeholder="Delivery Address" required></textarea>
+            <button type="submit" class="shop-btn">Place Order</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <footer>
+        <h2>CELESTINE ✦</h2>
+        <p>Your Skin. Your Celestial Glow.</p>
+        <p>© 2026 Celestine Skincare. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
